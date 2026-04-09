@@ -1,0 +1,44 @@
+{
+  "name": "x86-att-asm",
+  "displayName": "x86 AT&T Assembly (GAS)",
+  "description": "Syntax highlighting for x86 assembly in AT&T/GAS (GNU Assembler) style — supports registers, instructions, directives, SSE/AVX, and more",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.115.0"
+  },
+  "keywords": [
+    "x86",
+    "assembly",
+    "AT&T",
+    "GAS",
+    "asm"
+  ],
+  "icon": "icon.png",
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "asm-x86-att",
+        "aliases": [
+          "x86 Assembly",
+          "asm-x86-att"
+        ],
+        "extensions": [
+          ".s",
+          ".S",
+          ".asm"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "asm-x86-att",
+        "scopeName": "source.asm.x86.att",
+        "path": "./syntaxes/asm-x86-att.tmLanguage.json"
+      }
+    ]
+  }
+}
