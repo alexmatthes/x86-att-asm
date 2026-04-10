@@ -14,7 +14,7 @@
     "asm"
   ],
   "icon": "icon.png",
-  "publisher": "Alex Matthes",
+  "publisher": "alexmatthes",
   "repository": {
     "type": "git",
     "url": "https://github.com/alexmatthes/x86-att-asm"
