@@ -213,7 +213,7 @@
         {
           "comment": "Control flow instructions",
           "name": "keyword.control.assembly",
-          "match": "\\b(jmp|je|jne|jg|jge|jl|jle|ja|jae|jb|jbe|js|jns|jo|jno|jp|jnp|jc|jnc|jz|jnz|jcxz|jecxz|jrcxz|call|ret|retq|retf|iret|iretq|(loop|loope|loopne)[bwlq]?)\\b"
+          "match": "\\b(jmp|je|jne|jg|jge|jl|jle|ja|jae|jb|jbe|js|jns|jo|jno|jp|jnp|jc|jnc|jz|jnz|jcxz|jecxz|jrcxz|call|ret|retq|retf|iret|iretq|leave|enter|(loop|loope|loopne)[bwlq]?)\\b"
         },
         {
           "comment": "System and interrupt instructions",
